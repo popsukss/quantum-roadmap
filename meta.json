@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    { "id": "cp0", "label": "What Is Quantum Computing?", "type": "checkpoint" },
+    { "id": "cp1", "label": "Mathematical Prerequisites", "type": "checkpoint" },
+    { "id": "cp2", "label": "Linear Algebra", "type": "checkpoint" },
+    { "id": "cp3", "label": "Quantum Mechanics Foundations", "type": "checkpoint" },
+    { "id": "cp4", "label": "Quantum Information & Computing", "type": "checkpoint" },
+    { "id": "cp5", "label": "Quantum Algorithms", "type": "checkpoint" },
+    { "id": "cp6", "label": "Quantum Programming", "type": "checkpoint" },
+    { "id": "t1",  "label": "Hardware & Engineering", "type": "track" },
+    { "id": "t2",  "label": "Algorithms & Complexity Theory", "type": "track" },
+    { "id": "t3",  "label": "Quantum Machine Learning", "type": "track" },
+    { "id": "t4",  "label": "Cryptography & Security", "type": "track" },
+    { "id": "t5",  "label": "Sensing & Metrology", "type": "track" },
+    { "id": "t6",  "label": "Networks & Communication", "type": "track" },
+    { "id": "t7",  "label": "Quantum Simulation", "type": "track" },
+    { "id": "t8",  "label": "Optics & Photonics", "type": "track" },
+    { "id": "t9",  "label": "Foundations & Philosophy", "type": "track" },
+    { "id": "t10", "label": "Consciousness & Neuroscience", "type": "track" },
+    { "id": "t11", "label": "Industry & Ecosystem", "type": "track" },
+    { "id": "t12", "label": "Error Correction & Fault Tolerance", "type": "track" }
+  ],
+  "edges": [
+    { "from": "cp0", "to": "cp1" },
+    { "from": "cp1", "to": "cp2" },
+    { "from": "cp2", "to": "cp3" },
+    { "from": "cp3", "to": "cp4" },
+    { "from": "cp4", "to": "cp5" },
+    { "from": "cp5", "to": "cp6" },
+    { "from": "cp6", "to": "t1" },
+    { "from": "cp6", "to": "t2" },
+    { "from": "cp6", "to": "t3" },
+    { "from": "cp6", "to": "t4" },
+    { "from": "cp6", "to": "t5" },
+    { "from": "cp6", "to": "t6" },
+    { "from": "cp6", "to": "t7" },
+    { "from": "cp6", "to": "t8" },
+    { "from": "cp6", "to": "t9" },
+    { "from": "cp6", "to": "t10" },
+    { "from": "cp6", "to": "t11" },
+    { "from": "cp6", "to": "t12" }
+  ],
+  "entryPoints": [
+    { "background": "No STEM background", "startAt": "cp0" },
+    { "background": "High school / first-year undergrad", "startAt": "cp1" },
+    { "background": "Know calculus & vectors", "startAt": "cp2" },
+    { "background": "Physics major (QM done)", "startAt": "cp4" },
+    { "background": "CS major (algorithms background)", "startAt": "cp4" },
+    { "background": "Quantum researcher (theory done)", "startAt": "cp6" }
+  ]
+}
