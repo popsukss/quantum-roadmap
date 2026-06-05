@@ -1,7 +1,7 @@
 ---
 title: SUTD Quantum Initiatives — Quantum Computing Roadmap
 created: 2026-05-20
-updated: 2026-05-20
+updated: 2026-06-05
 status: draft
 ---
 
@@ -24,14 +24,15 @@ status: draft
                           └─► [CP5] Quantum Algorithms
                                 └─► [CP6] Quantum Programming
                                       └─► ══ LAUNCH POINT ══
-                                              │
-                    ┌───────────┬─────────────┼──────────────┬───────────────┐
-                    ▼           ▼             ▼              ▼               ▼
-               Hardware     Algorithms      QML         Cryptography    Simulation
-               & Eng.       & Complexity               & Security
-                    │           │             │              │               │
-                 [more tracks below]
+                                                    │
+         ┌──────────┬──────────────┬────────────────┼─────────────┬───────────────┐
+         ▼          ▼              ▼                ▼             ▼               ▼
+      Hardware   Algorithms     QML          Error Correction  Cryptography  Simulation
+      & Eng.    & Complexity               & Fault Tolerance   & Security
+      [T1]        [T2]         [T3]              [T12]            [T4]          [T7]
 ```
+
+> Also available after the Launch Point: [T5 — Sensing & Metrology](#track-5--quantum-sensing--metrology) · [T6 — Networks & Communication](#track-6--quantum-networks--communication) · [T8 — Optics & Photonics](#track-8--quantum-optics--photonics) · [T9 — Foundations & Philosophy](#track-9--quantum-foundations--philosophy) · [T10 — Consciousness & Neuroscience](#track-10--quantum-consciousness--neuroscience) · [T11 — Industry & Ecosystem](#track-11--quantum-industry--ecosystem)
 
 **Entry points by background:**
 
@@ -46,6 +47,63 @@ status: draft
 
 ---
 
+## Table of Contents
+
+**Foundation Phase** — complete in order
+
+1. [CP0 — What Is Quantum Computing?](#checkpoint-0--what-is-quantum-computing) *(~1–2 weeks)*
+2. [CP1 — Mathematical Prerequisites](#checkpoint-1--mathematical-prerequisites) *(~2–4 weeks)*
+3. [CP2 — Linear Algebra ⭐](#checkpoint-2--linear-algebra-for-quantum-computing) *(~4–8 weeks)*
+4. [CP3 — Quantum Mechanics Foundations](#checkpoint-3--quantum-mechanics-foundations) *(~3–5 weeks)*
+5. [CP4 — Quantum Information & Computing](#checkpoint-4--quantum-information--computing) *(~6–8 weeks)*
+6. [CP5 — Quantum Algorithms](#checkpoint-5--quantum-algorithms) *(~4–6 weeks)*
+7. [CP6 — Quantum Programming](#checkpoint-6--quantum-programming) *(~3–4 weeks to first project)*
+8. [★ Launch Point — Choose Your Track](#-launch-point--choose-your-track-)
+
+**Specialized Tracks** — pick one or more after CP6
+
+| Track | Track |
+|---|---|
+| [T1 — Hardware & Engineering](#track-1--quantum-hardware--engineering) | [T7 — Quantum Simulation](#track-7--quantum-simulation) |
+| [T2 — Algorithms & Complexity Theory](#track-2--quantum-algorithms--complexity-theory) | [T8 — Quantum Optics & Photonics](#track-8--quantum-optics--photonics) |
+| [T3 — Quantum Machine Learning](#track-3--quantum-machine-learning-qml) | [T9 — Foundations & Philosophy](#track-9--quantum-foundations--philosophy) |
+| [T4 — Cryptography & Security](#track-4--quantum-cryptography--security) | [T10 — Consciousness & Neuroscience](#track-10--quantum-consciousness--neuroscience) |
+| [T5 — Sensing & Metrology](#track-5--quantum-sensing--metrology) | [T11 — Industry & Ecosystem](#track-11--quantum-industry--ecosystem) |
+| [T6 — Networks & Communication](#track-6--quantum-networks--communication) | [T12 — Error Correction & Fault Tolerance](#track-12--quantum-error-correction--fault-tolerance) |
+
+---
+
+## Using This GitHub Repository
+
+This roadmap is designed to be used interactively on GitHub. Here is how to get the most out of it.
+
+### Tracking Your Progress
+
+**Option A — Fork and track locally (recommended)**
+1. Click **Fork** (top-right on GitHub) to create your own copy of this repo
+2. Clone your fork: `git clone https://github.com/<your-username>/quantum-roadmap.git`
+3. Edit `README.md` and check off boxes as you complete resources — change `- [ ]` to `- [x]`
+4. Commit and push: `git add README.md && git commit -m "cp2: complete linear algebra" && git push`
+5. Your progress is version-controlled and visible on your profile activity graph
+
+**Option B — Edit directly on GitHub**
+In your forked copy, click the pencil icon (✏) on the README. GitHub renders `- [ ]` as interactive checkboxes — clicking them edits the file and auto-commits. No local setup needed.
+
+### Navigating the Document
+
+- Use the **Table of Contents** above for instant jumps to any checkpoint or track
+- On GitHub, click the outline icon (☰, top-left of the README) to open the auto-generated document outline
+- Use `Ctrl+F` / `Cmd+F` to search within the page for any topic or keyword
+
+### Contributing
+
+Found an error, dead link, or missing resource?
+- **Small fix:** Submit a [Pull Request](https://github.com/popsukss/quantum-roadmap/pulls) directly
+- **Discussion / suggestions:** Open an [Issue](https://github.com/popsukss/quantum-roadmap/issues)
+- Keep the format consistent — checkboxes, section headers, and concise one-line descriptions per resource
+
+---
+
 ## Foundation Phase
 
 ---
@@ -55,6 +113,8 @@ status: draft
 **Who:** Anyone. No math needed. Just curiosity.
 
 **Goal:** Build intuition before equations. Understand *why* quantum computing matters and what makes it different.
+
+**Estimated time:** 1–2 weeks at ~5 hrs/week
 
 #### Concepts
 - [ ] Classical bits vs qubits
@@ -67,7 +127,7 @@ status: draft
 #### Resources
 
 **Videos**
-- [ ] [IBM — What is Quantum Computing?](https://www.ibm.com/topics/quantum-computing) — short, clean overview
+- [ ] [IBM — What is Quantum Computing?](https://www.ibm.com/think/topics/quantum-computing) — short, clean overview
 - [ ] [Kurzgesagt — Quantum Computers Explained](https://www.youtube.com/watch?v=JhHMJCUmq28)
 - [ ] [3Blue1Brown — Quantum Computing playlist](https://www.youtube.com/c/3blue1brown)
 - [ ] [Quantum to Cosmos — Perimeter Institute interactive scale](https://quantumtocosmos.ca/#/scale?value=14)
@@ -86,6 +146,8 @@ status: draft
 **Who:** Beginners without strong math background.
 
 **Goal:** Acquire the mathematical toolkit needed for linear algebra. If you already know complex numbers, vectors, and basic probability — skip to CP2.
+
+**Estimated time:** 2–4 weeks at ~5–8 hrs/week
 
 #### Concepts
 - [ ] **Complex numbers** — modulus, argument, Euler's formula $e^{i\theta} = \cos\theta + i\sin\theta$
@@ -111,6 +173,8 @@ status: draft
 **Who:** Anyone with CP1 (or equivalent math background).
 
 **Critical checkpoint.** Quantum computing is almost entirely linear algebra. This is the most important foundation.
+
+**Estimated time:** 4–8 weeks at ~8–10 hrs/week
 
 #### Concepts
 
@@ -144,7 +208,7 @@ status: draft
 
 **Supplementary**
 - [ ] [Quantum Country — Quantum Computing for the Very Curious](https://quantum.country/qcvc) — spaced repetition, free, interactive
-- [ ] [Brilliant.org — Linear Algebra](https://brilliant.org/courses/linear-algebra/) *(paid but excellent)*
+- [ ] [Brilliant.org — Linear Algebra](https://brilliant.org/learn/quantum-computing/) *(paid but excellent)*
 
 **Practice Problems**
 - [ ] Compute $\langle 0 | H | 0 \rangle$ where $H$ is the Hadamard gate
@@ -160,6 +224,8 @@ status: draft
 **Who:** Has completed CP2.
 
 **Goal:** Understand the physical theory that quantum computing is built on.
+
+**Estimated time:** 3–5 weeks at ~6–8 hrs/week
 
 > Note: You do not need to solve the Schrödinger equation. You need the *postulates* and the *physical intuition*.
 
@@ -202,6 +268,8 @@ status: draft
 **Who:** Has completed CP2 and CP3 (or has equivalent physics background).
 
 **Goal:** Translate quantum mechanics into the language of quantum computation. This is where theory meets the computer science.
+
+**Estimated time:** 6–8 weeks at ~8–10 hrs/week
 
 #### Concepts
 
@@ -246,13 +314,13 @@ status: draft
 
 **Primary**
 - [ ] *Quantum Computation and Quantum Information* — Nielsen & Chuang (Ch. 1–4, 8) — **the bible**
-- [ ] [IBM Quantum Learning](https://learning.quantum.ibm.com/) — free, structured, official IBM curriculum
+- [ ] [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en) — free, structured, official IBM curriculum
 - [ ] [Qiskit Textbook](https://github.com/Qiskit/textbook) — free, hands-on, code-alongside
 
 **Supplementary**
 - [ ] [Quantum Country — Quantum Computing](https://quantum.country/qcvc) — spaced repetition learning
 - [ ] *An Introduction to Quantum Computing* — Kaye, Laflamme & Mosca (free PDF available)
-- [ ] [Preskill's Lecture Notes — Quantum Information (Ch. 1–5)](http://theory.caltech.edu/~preskill/ph219/) — graduate level but freely available
+- [ ] [Preskill's Lecture Notes — Quantum Information (Ch. 1–5)](https://www.theory.caltech.edu/~preskill/ph219/) — graduate level but freely available
 
 **Milestone:** Can draw the quantum teleportation circuit, explain why CNOT + single-qubit gates are universal, compute the density matrix of a mixed state, and implement a Bell state preparation circuit.
 
@@ -262,20 +330,18 @@ status: draft
 
 **Who:** Has completed CP4.
 
-**Goal:** Understand the core algorithmic results that give quantum computers their power. Develop intuition for *why* quantum speedups exist.
+**Goal:** Understand the core algorithmic techniques that give quantum computers their power, and develop intuition for *why* quantum speedups exist.
+
+**Estimated time:** 4–6 weeks at ~8 hrs/week
+
+> The foundational oracle algorithms (Deutsch, Deutsch-Jozsa, Bernstein-Vazirani, Simon) are introduced here but studied in full depth — including query complexity lower bounds — in [Track 2](#track-2--quantum-algorithms--complexity-theory).
 
 #### Concepts
 
-**Foundational Algorithms**
-- [ ] Deutsch's algorithm — first quantum speedup, 1 query vs 2
-- [ ] Deutsch-Jozsa — exponential query advantage
-- [ ] Bernstein-Vazirani — linear to 1 query
-- [ ] Simon's algorithm — exponential speedup, structural
-
 **Core Techniques**
-- [ ] Quantum Fourier Transform (QFT)
-- [ ] Phase estimation algorithm (QPE) — used in almost everything
-- [ ] Amplitude amplification — the engine behind Grover's
+- [ ] **Quantum Fourier Transform (QFT)** — quantum analog of DFT; foundation of most exponential speedups
+- [ ] **Phase Estimation (QPE)** — extracts eigenvalues; used in Shor's, HHL, quantum chemistry, and more
+- [ ] **Amplitude Amplification** — generalization of Grover's; the engine behind quadratic speedups
 
 **Major Algorithms**
 - [ ] **Grover's algorithm** — quadratic speedup for unstructured search $O(\sqrt{N})$
@@ -287,12 +353,23 @@ status: draft
 - [ ] **VQE** — Variational Quantum Eigensolver (near-term)
 - [ ] **Quantum walks** — search and simulation
 
-**Complexity Theory**
+**Complexity & What Speedups Mean**
 - [ ] P, NP, BPP review
 - [ ] BQP — bounded-error quantum polynomial time
 - [ ] QMA — quantum analog of NP
 - [ ] Oracle separations and what they mean
 - [ ] Quantum advantage vs quantum supremacy
+
+> For deeper complexity theory — query complexity lower bounds, QIP = PSPACE, quantum de Finetti — see [Track 2](#track-2--quantum-algorithms--complexity-theory).
+
+**Quantum State Estimation & Tomography**
+- [ ] **Quantum state tomography (QST)** — reconstruct $\rho$ from repeated measurements; cost scales as $4^n$ — exponential in qubits
+- [ ] **Quantum process tomography (QPT)** — characterize a quantum channel $\mathcal{E}$; essential for gate calibration
+- [ ] **Randomized benchmarking (RB)** — efficient, noise-robust gate fidelity estimation; standard in hardware labs
+- [ ] **Classical shadows** (Huang, Kueng, Preskill 2020) — estimate many observables with $O(\log M)$ measurements; near-optimal
+- [ ] **Why tomography is hard** — full QST requires exponential resources; hardness is a fundamental limit, not a practical shortcoming
+- [ ] **Shadow tomography** (Aaronson) — information-theoretic lower bounds on how many copies are needed to learn properties of $\rho$
+- [ ] Connection to hardware: tomography errors reveal miscalibrated gates, crosstalk, and coherent errors before they corrupt algorithm output
 
 #### Resources
 
@@ -302,11 +379,17 @@ status: draft
 - [ ] [Aaronson's Lecture Notes (CS 378)](https://www.scottaaronson.com/qclec.pdf) — free
 - [ ] [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org/) — catalogue of all known quantum algorithms
 
+**Tomography & Benchmarking**
+- [ ] Nielsen & Chuang — Ch. 8 (quantum operations and process tomography)
+- [ ] [Huang, Kueng, Preskill — Predicting Many Properties of a Quantum System from Very Few Measurements](https://arxiv.org/abs/2002.08953) — classical shadows paper
+- [ ] [Preskill — Lecture Notes Ch. 3](https://www.theory.caltech.edu/~preskill/ph219/) — quantum noise and tomography
+- [ ] [Emerson et al. — Scalable Noise Estimation with Random Unitary Operators](https://arxiv.org/abs/quant-ph/0503243) — randomized benchmarking
+
 **Supplementary**
-- [ ] [Preskill's Lecture Notes — Ch. 6](http://theory.caltech.edu/~preskill/ph219/)
+- [ ] [Preskill's Lecture Notes — Ch. 6](https://www.theory.caltech.edu/~preskill/ph219/)
 - [ ] [Coles et al. — Quantum Algorithm Implementations for Beginners](https://arxiv.org/abs/1804.03719) — hands-on arXiv paper
 
-**Milestone:** Can implement Grover's algorithm from scratch, explain the structure of Shor's algorithm (both quantum and classical parts), and place BQP correctly in the complexity hierarchy.
+**Milestone:** Can implement Grover's algorithm from scratch, explain the structure of Shor's algorithm (both quantum and classical parts), place BQP correctly in the complexity hierarchy, and explain why full state tomography is exponentially hard and what classical shadows improve.
 
 ---
 
@@ -315,6 +398,8 @@ status: draft
 **Who:** Has completed CP4 (CP5 helpful but not required to begin).
 
 **Goal:** Write, simulate, and run real quantum circuits on actual quantum hardware.
+
+**Estimated time:** 3–4 weeks to first hardware run; ongoing as you build more projects
 
 #### Concepts
 
@@ -335,27 +420,26 @@ status: draft
 - [ ] Run VQE with a simple Hamiltonian
 
 **Real Hardware Access**
-- [ ] [IBM Quantum Network](https://quantum.ibm.com/) — free access to real quantum computers
+- [ ] [IBM Quantum Network](https://quantum.cloud.ibm.com/) — free access to real quantum computers
 - [ ] [AWS Braket](https://aws.amazon.com/braket/) — access to IonQ, Rigetti, OQC
-- [ ] [Azure Quantum](https://azure.microsoft.com/en-us/products/quantum) — Quantinuum, IonQ
+- [ ] [Azure Quantum](https://azure.microsoft.com/en-us/solutions/quantum-computing/) — Quantinuum, IonQ
 - [ ] [Google Quantum AI](https://quantumai.google/) — research access
 
 #### Resources
 
 **Qiskit**
-- [ ] [IBM Quantum Learning](https://learning.quantum.ibm.com/) — official, free, structured curriculum
+- [ ] [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en) — official, free, structured curriculum
 - [ ] [Qiskit GitHub](https://github.com/Qiskit/qiskit)
-- [ ] [Qiskit Textbook (legacy)](https://qiskit.org/learn)
 
 **PennyLane**
-- [ ] [PennyLane Tutorials](https://pennylane.ai/qml/quantum-computing) — excellent interactive tutorials
+- [ ] [PennyLane Tutorials](https://pennylane.ai/quantum-computing) — excellent interactive tutorials
 - [ ] [PennyLane Codebook](https://pennylane.ai/codebook/) — structured learning path
 - [ ] [PennyLane GitHub](https://github.com/PennyLaneAI/pennylane)
 
 **Cirq**
-- [ ] [Cirq Documentation & Tutorials](https://quantumai.google/cirq/tutorials)
+- [ ] [Cirq Documentation & Tutorials](https://quantumai.google/cirq/experiments)
 
-**Projects to build**
+#### Projects to build
 - [ ] Bell state preparation and measurement
 - [ ] Bernstein-Vazirani implementation
 - [ ] Grover's algorithm (2–3 qubits)
@@ -408,10 +492,10 @@ status: draft
 #### Resources
 - [ ] [Krantz et al. — A Quantum Engineer's Guide to Superconducting Qubits](https://arxiv.org/abs/1904.06560) — comprehensive review
 - [ ] [Brylinski & Chen — Mathematics of Quantum Computation] *(theory)*
-- [ ] [Gottesman — Stabilizer Codes and Quantum Error Correction](https://thesis.library.caltech.edu/2900/) — PhD thesis, free
-- [ ] [Preskill — Lecture Notes Ch. 7 (Error Correction)](http://theory.caltech.edu/~preskill/ph219/)
+- [ ] [Gottesman — Stabilizer Codes and Quantum Error Correction](https://arxiv.org/abs/quant-ph/9705052) — PhD thesis, free
+- [ ] [Preskill — Lecture Notes Ch. 7 (Error Correction)](https://www.theory.caltech.edu/~preskill/ph219/)
 - [ ] *Quantum Error Correction: An Introductory Guide* — Devitt, Munro & Nemoto — arXiv:0905.2794
-- [ ] [IBM Quantum Hardware Documentation](https://quantum.ibm.com/services/resources)
+- [ ] [IBM Quantum Hardware Documentation](https://quantum.cloud.ibm.com/computers)
 - [ ] [Perimeter Institute PSI Online — Condensed Matter](https://psi-online.perimeterinstitute.ca/collections) — graduate lectures, free
 
 ---
@@ -422,23 +506,36 @@ status: draft
 
 **Career paths:** Quantum algorithm researcher, complexity theorist, quantum software scientist at Google/IBM/AWS.
 
+> **Difficulty gradient:** Part A is accessible after CP5. Part B requires comfort with mathematical proofs. Part C is research-level — expect to spend months, not weeks.
+
 #### Core Topics
-- [ ] Advanced quantum algorithms (HHL, QML primitives, quantum walks)
-- [ ] Query complexity lower bounds — polynomial and adversary methods
-- [ ] Quantum complexity theory: QMA, QPCP conjecture, QMA-hardness
+
+**Part A — Foundational Oracle Algorithms** *(accessible after CP5)*
+- [ ] Deutsch's algorithm — 1 query vs 2 classical; simplest quantum speedup
+- [ ] Deutsch-Jozsa — exponential query advantage; illustrates quantum parallelism
+- [ ] Bernstein-Vazirani — linear to 1 query; foundation for quantum linear algebra speedups
+- [ ] Simon's algorithm — exponential speedup via hidden subgroup; direct ancestor of Shor's algorithm
+- [ ] Focus on *why* each algorithm works, not just implementing it — the structural reason is the lesson
+
+**Part B — Intermediate: Algorithms & Structure** *(requires mathematical maturity)*
+- [ ] Hidden subgroup problem (HSP) — unifying framework behind Shor's, Simon's, and Bernstein-Vazirani
+- [ ] Advanced quantum algorithms: HHL, quantum walks, QML primitives
+- [ ] Classical simulation of quantum circuits: stabilizer formalism, MPS, tensor networks
+- [ ] Quantum advantage and NISQ complexity
+
+**Part C — Advanced: Complexity Theory** *(research-level)*
+- [ ] Query complexity lower bounds — polynomial method and adversary method
+- [ ] Quantum complexity classes: QMA, QPCP conjecture, QMA-hardness
 - [ ] Communication complexity in quantum settings
 - [ ] Interactive proof systems: QIP = PSPACE
 - [ ] Quantum de Finetti theorem
-- [ ] Classical simulation of quantum circuits (stabilizer formalism, MPS)
-- [ ] Quantum advantage and NISQ complexity
 
 #### Resources
-- [ ] [Aaronson — Quantum Computing Since Democritus](https://www.scottaaronson.com/democritus/) *(book)*
+- [ ] [Aaronson — Quantum Computing Since Democritus](https://www.scottaaronson.com/democritus/) *(book — covers Parts A & B)*
 - [ ] [Aaronson's Blog — Shtetl-Optimized](https://scottaaronson.blog/) — cutting-edge theory commentary
-- [ ] [Watrous — Theory of Quantum Information](https://cs.uwaterloo.ca/~watrous/TQI/) — free, rigorous, complete
+- [ ] [Watrous — Theory of Quantum Information](https://cs.uwaterloo.ca/~watrous/TQI/) — free, rigorous, complete *(Part C)*
 - [ ] [Bravyi, Gosset, König — Quantum advantage with shallow circuits](https://arxiv.org/abs/1704.00690)
 - [ ] [Quantum Algorithm Zoo](https://quantumalgorithmzoo.org/)
-- [ ] [Shalev-Shwartz & Ben-David — arXiv complexity resources]
 
 ---
 
@@ -461,7 +558,7 @@ status: draft
 - [ ] Quantum generative models (QGAN, born machines)
 
 #### Resources
-- [ ] [PennyLane QML Tutorials](https://pennylane.ai/qml/quantum-computing) — best practical resource, free
+- [ ] [PennyLane QML Tutorials](https://pennylane.ai/quantum-computing) — best practical resource, free
 - [ ] [PennyLane Codebook](https://pennylane.ai/codebook/)
 - [ ] *Machine Learning with Quantum Computers* — Schuld & Petruccione (Springer, 2nd ed.)
 - [ ] [Cerezo et al. — Variational Quantum Algorithms](https://arxiv.org/abs/2012.09265) — review paper
@@ -506,9 +603,9 @@ status: draft
 #### Resources
 - [ ] [NIST PQC Project](https://csrc.nist.gov/projects/post-quantum-cryptography) — official standards, free
 - [ ] *Quantum Cryptography and Secret-Key Distillation* — Gisin, Ribordy, Tittel, Zbinden — Rev. Mod. Phys.
-- [ ] [Lo, Lütkenhaus & Preskill — Secure QKD with Realistic Devices](https://arxiv.org/abs/quant-ph/0101170)
+- [ ] [Shor & Preskill — Simple Proof of Security of the BB84 Protocol](https://arxiv.org/abs/quant-ph/0003004)
 - [ ] [PQCrypto conference papers](https://pqcrypto.org/)
-- [ ] [Bernstein & Lange — Post-Quantum Cryptography](https://pqcrypto.org/www.springer.com/978-3-540-88701-0.html)
+- [ ] Bernstein & Lange — *Post-Quantum Cryptography* (Springer, ISBN 978-3-540-88701-0)
 
 ---
 
@@ -532,8 +629,14 @@ status: draft
 #### Resources
 - [ ] [Degen, Reinhard & Cappellaro — Quantum Sensing](https://arxiv.org/abs/1611.02427) — comprehensive review, free
 - [ ] [Giovannetti, Lloyd & Maccone — Quantum-Enhanced Measurements](https://arxiv.org/abs/quant-ph/0412078)
-- [ ] [LIGO Scientific Collaboration — Quantum noise reduction papers](https://www.ligo.org/)
+- [ ] [LIGO Scientific Collaboration — Quantum noise reduction papers](https://ligo.org/)
 - [ ] [Wineland Nobel Lecture — Ion traps and quantum metrology](https://www.nobelprize.org/prizes/physics/2012/wineland/lecture/)
+
+#### Practical Projects
+- [ ] Derive the quantum Cramér-Rao bound for phase estimation with $n$ qubits and verify the Heisenberg scaling
+- [ ] Simulate Ramsey interferometry with shot noise in Python — plot signal-to-noise vs interrogation time
+- [ ] Model NV center magnetometry: compute sensitivity from spin coherence time $T_2$ and contrast
+- [ ] Reproduce a squeezed-state phase sensitivity calculation showing noise below the standard quantum limit
 
 ---
 
@@ -557,9 +660,15 @@ status: draft
 #### Resources
 - [ ] [Wehner, Elkouss & Hanson — Quantum Internet: A Vision for the Road Ahead](https://www.science.org/doi/10.1126/science.aam9288) — Science paper, seminal
 - [ ] [Kimble — The Quantum Internet](https://www.nature.com/articles/nature07127)
-- [ ] [Quantum Internet Alliance (QIA)](https://quantum-internet.team/)
+- [ ] [Quantum Internet Alliance (QIA)](https://qia.eu/)
 - [ ] [NetSQUID — Network Quantum Simulator](https://netsquid.org/) — simulation toolkit
-- [ ] [QuTech Academy](https://qutech.nl/academy/) — free online courses on quantum networks
+- [ ] [QuTech Academy](https://qutechacademy.nl/) — free online courses on quantum networks
+
+#### Practical Projects
+- [ ] Implement BB84 protocol with intercept-resend attack in Python — compute QBER as a function of eavesdropping rate
+- [ ] Simulate entanglement swapping: two Bell pairs → one shared Bell pair across three nodes
+- [ ] Model quantum repeater chain fidelity vs distance and distillation rounds in NetSQUID
+- [ ] Estimate raw key rate vs distance for satellite QKD using the PLOB bound
 
 ---
 
@@ -584,9 +693,15 @@ status: draft
 #### Resources
 - [ ] [Aspuru-Guzik et al. — Simulated Quantum Computation of Molecular Energies](https://www.science.org/doi/10.1126/science.1113479) — first quantum chemistry paper
 - [ ] [McArdle et al. — Quantum Computational Chemistry](https://arxiv.org/abs/1808.10402) — review, free
-- [ ] [PennyLane Quantum Chemistry Tutorials](https://pennylane.ai/qml/quantum-computing) — hands-on
-- [ ] [Qiskit Nature](https://github.com/Qiskit/qiskit-nature) — quantum chemistry in Qiskit
+- [ ] [PennyLane Quantum Chemistry Tutorials](https://pennylane.ai/quantum-computing) — hands-on
+- [ ] [Qiskit Nature](https://github.com/qiskit-community/qiskit-nature) — quantum chemistry in Qiskit
 - [ ] *The Wigner Function in Science and Technology* — (for phase space methods)
+
+#### Practical Projects
+- [ ] VQE for $H_2$ ground state energy using Qiskit Nature or PennyLane — compare to exact diagonalization
+- [ ] Manually apply Jordan-Wigner transform to a 4-mode fermionic Hamiltonian and verify qubit operator form
+- [ ] Trotterize the transverse-field Ising model, run on simulator, compare fidelity vs Trotter step count
+- [ ] Estimate qubit and T-gate count for simulating FeMoco at chemical accuracy using resource estimation tools
 
 ---
 
@@ -612,8 +727,14 @@ status: draft
 - [ ] [Coursera — Quantum Optics 1: Single Photons](https://www.coursera.org/learn/quantum-optics-single-photon) — free audit, excellent course
 - [ ] *Introductory Quantum Optics* — Gerry & Knight (Cambridge) — standard textbook
 - [ ] *Quantum Optics: An Introduction* — Mark Fox
-- [ ] [Leonhardt — Measuring the Quantum State of Light](https://www.cambridge.org/core/books/measuring-the-quantum-state-of-light)
+- [ ] Leonhardt — *Measuring the Quantum State of Light* (Cambridge University Press)
 - [ ] [KLM Paper — Knill, Laflamme, Milburn — A Scheme for Efficient Quantum Computation with Linear Optics](https://www.nature.com/articles/35051009)
+
+#### Practical Projects
+- [ ] Simulate the Hong-Ou-Mandel effect: two-photon input to a 50/50 beam splitter, show photon bunching in Fock basis
+- [ ] Model squeezed state generation: compute quadrature variances and verify one is below shot noise
+- [ ] Run a boson sampling circuit in Strawberry Fields (PennyLane photonics plugin) and compare to classical sampler
+- [ ] Implement a simple linear-optical CNOT gate and verify truth table via simulation
 
 ---
 
@@ -721,11 +842,97 @@ status: draft
 
 ---
 
+### Track 12 — Quantum Error Correction & Fault Tolerance
+
+**For:** Researchers and engineers working on the path from NISQ devices to fault-tolerant quantum computers. QEC is now one of the largest subfields in quantum computing, with dedicated teams at every major hardware company.
+
+**Career paths:** Fault-tolerant quantum computing researcher, QEC engineer (IBM, Google, Microsoft, Quantinuum), quantum compiler developer, logical qubit architect.
+
+**Prerequisites:** CP4 (noise and decoherence concepts are essential). Track 1 (hardware) is complementary but not required.
+
+> Every useful quantum algorithm (Shor's, fault-tolerant chemistry, etc.) requires logical error rates far below what physical qubits achieve today. Bridging this gap — through encoding, decoding, and fault-tolerant gate synthesis — is the central engineering challenge of the field. Current estimates require 1,000–10,000 physical qubits per logical qubit for surface codes at useful fidelities.
+
+#### Core Topics
+
+**Stabilizer Formalism**
+- [ ] Pauli group and stabilizer groups
+- [ ] Stabilizer states and the stabilizer formalism (Gottesman)
+- [ ] Clifford circuits — efficient classical simulation (Gottesman-Knill theorem)
+- [ ] Syndrome measurement without collapsing logical state
+
+**Quantum Error Correcting Codes**
+- [ ] 3-qubit bit-flip and phase-flip codes (warm-up)
+- [ ] **Shor code** — first 9-qubit code correcting arbitrary single-qubit errors
+- [ ] CSS codes (Calderbank-Shor-Steane) — constructed from classical linear codes
+- [ ] **Steane [[7,1,3]] code** — smallest CSS code, pedagogically central
+- [ ] Codeword distances and error correction capacity
+- [ ] Bounds: Singleton bound, Hamming bound, quantum Singleton (Knill-Laflamme)
+
+**Surface Codes & Topological Codes**
+- [ ] **Surface code (toric code)** — dominant near-term architecture; 2D grid of physical qubits
+- [ ] Logical operators on the surface code (string operators)
+- [ ] Threshold theorem — below the threshold error rate, arbitrarily low logical error is achievable
+- [ ] Color codes — transversal gates, alternative to surface codes
+- [ ] Floquet codes and honeycomb codes (recent; Microsoft/Hastings-Haah-Freedman)
+
+**Decoding Algorithms**
+- [ ] **Minimum Weight Perfect Matching (MWPM)** — standard surface code decoder
+- [ ] Union-Find decoder — near-linear time, hardware-friendly
+- [ ] Neural network decoders — learned from syndrome data
+- [ ] Renormalization group decoders
+
+**Fault-Tolerant Gate Synthesis**
+- [ ] Transversal gates — simplest fault-tolerant gates; not universal alone
+- [ ] **Magic state distillation** — how to implement the $T$ gate fault-tolerantly
+- [ ] Gate teleportation — implement non-Clifford gates via resource states
+- [ ] Universal fault-tolerant gate sets $\{H, S, T, CNOT\}$
+- [ ] Overhead estimates — physical qubit cost per logical qubit for practical algorithms
+
+**Quantum LDPC Codes** *(frontier)*
+- [ ] Classical LDPC codes — background
+- [ ] Quantum LDPC (qLDPC) codes — constant rate, potentially lower overhead than surface codes
+- [ ] Hypergraph product codes and fiber bundle codes
+- [ ] Recent progress: good qLDPC codes achieving constant rate and linear distance (Panteleev-Kalachev, Leverrier et al.)
+
+#### Resources
+
+**Foundational**
+- [ ] [Gottesman — Stabilizer Codes and Quantum Error Correction](https://arxiv.org/abs/quant-ph/9705052) — PhD thesis, the definitive reference, free
+- [ ] [Preskill — Lecture Notes Ch. 7 (Quantum Error Correction)](https://www.theory.caltech.edu/~preskill/ph219/) — free, graduate level
+- [ ] Nielsen & Chuang — Ch. 10 (quantum error-correcting codes)
+- [ ] [Devitt, Munro & Nemoto — Quantum Error Correction for Beginners](https://arxiv.org/abs/0905.2794) — accessible review, free
+
+**Surface Codes**
+- [ ] [Fowler et al. — Surface Codes: Towards Practical Large-Scale Quantum Computation](https://arxiv.org/abs/1208.0928) — comprehensive surface code review
+- [ ] [Dennis et al. — Topological Quantum Memory](https://arxiv.org/abs/quant-ph/0110143) — toric code and MWPM decoder
+- [ ] [Litinski — A Game of Surface Codes](https://arxiv.org/abs/1808.02892) — practical fault-tolerant architecture, readable
+
+**Fault Tolerance & Overhead**
+- [ ] [Aharonov & Ben-Or — Fault-Tolerant Quantum Computation with Constant Error Rate](https://arxiv.org/abs/quant-ph/9906129)
+- [ ] [Bravyi & Haah — Magic state distillation with low overhead](https://arxiv.org/abs/1209.2426)
+- [ ] [Campbell, Terhal & Vuillot — Roads Towards Fault-Tolerant Universal Quantum Computation](https://arxiv.org/abs/1612.07330) — review of gate synthesis approaches
+
+**Quantum LDPC (frontier)**
+- [ ] [Panteleev & Kalachev — Asymptotically Good Quantum and Locally Testable Classical LDPC Codes](https://arxiv.org/abs/2202.13641)
+- [ ] [Leverrier, Tillich & Zémor — Quantum Expander Codes](https://arxiv.org/abs/1504.00822)
+
+**Courses**
+- [ ] [Preskill's Ph219 — Quantum Information and Computation](https://www.theory.caltech.edu/~preskill/ph219/) — Ch. 7 covers QEC in depth
+- [ ] [Perimeter Institute PSI Online — Quantum Error Correction lectures](https://psi-online.perimeterinstitute.ca/collections)
+
+#### Practical Projects
+- [ ] Implement the Steane [[7,1,3]] code in Qiskit — encode, inject an error, run syndrome measurement, decode
+- [ ] Simulate surface code rounds using [Stim](https://github.com/quantumlib/Stim) — fast stabilizer simulator by Google
+- [ ] Implement MWPM decoder from scratch on a distance-3 surface code
+- [ ] Estimate magic state distillation overhead for a target $T$-gate infidelity of $10^{-10}$
+
+---
+
 ## Supplementary Resources (Cross-Track)
 
 ### Free Course Collections
 - [ ] [Perimeter Institute PSI Online](https://psi-online.perimeterinstitute.ca/collections) — full graduate curriculum: QFT, quantum information, condensed matter, GR, cosmology. Completely free.
-- [ ] [IBM Quantum Learning](https://learning.quantum.ibm.com/) — structured, hands-on, free
+- [ ] [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en) — structured, hands-on, free
 - [ ] [PennyLane Codebook](https://pennylane.ai/codebook/) — best for QML and programming, free
 - [ ] [Coursera — Quantum Optics 1: Single Photons](https://www.coursera.org/learn/quantum-optics-single-photon) — free audit available
 
@@ -749,14 +956,16 @@ status: draft
 - [ ] [Peruzzo et al. — A variational eigenvalue solver on a photonic chip](https://arxiv.org/abs/1304.3061) — original VQE paper
 - [ ] [Arute et al. — Quantum supremacy using a programmable superconducting processor](https://www.nature.com/articles/s41586-019-1666-5) — Google's quantum supremacy claim
 - [ ] [Krantz et al. — A Quantum Engineer's Guide to Superconducting Qubits](https://arxiv.org/abs/1904.06560)
+- [ ] [Fowler et al. — Surface Codes: Towards Practical Large-Scale Quantum Computation](https://arxiv.org/abs/1208.0928)
+- [ ] [Huang, Kueng, Preskill — Predicting Many Properties of a Quantum System from Very Few Measurements](https://arxiv.org/abs/2002.08953) — classical shadows
 
 ### Communities & Events
 - [ ] [Quantum Computing Stack Exchange](https://quantumcomputing.stackexchange.com/) — Q&A community
-- [ ] [Qiskit Slack](https://ibm.co/joinqiskitslack) — IBM quantum community
+- [ ] [Qiskit Slack](https://qisk.it/join-slack) — IBM quantum community
 - [ ] [PennyLane Forum](https://discuss.pennylane.ai/)
 - [ ] [IEEE Quantum Week](https://qce.quantum.ieee.org/)
 - [ ] [QIP Conference](https://qipconference.org/) — premier quantum information theory conference
-- [ ] [APS March Meeting](https://march.aps.org/) — major physics conference, large quantum section
+- [ ] [APS March Meeting](https://www.aps.org/meetings/march) — major physics conference, large quantum section
 
 ---
 
@@ -778,7 +987,7 @@ status: draft
 | 1 | CP1–CP2: Math + Linear Algebra complete |
 | 2 | CP3: Quantum Mechanics fundamentals |
 | 3 | CP4: Quantum Information (Nielsen & Chuang Ch. 1–4 + IBM Quantum Learning) |
-| 4 | CP5: Quantum Algorithms |
+| 4 | CP5: Quantum Algorithms (QFT, QPE, Amplitude Amplification, Grover's, Shor's, tomography) |
 | 5 | CP6: Quantum Programming (build 5 projects in Qiskit/PennyLane) |
 | 6 | Track exploration: start specialized track |
 
@@ -790,10 +999,20 @@ status: draft
 | Q3 | CP5–CP6 |
 | Q4 | Track specialization begins |
 
+### Track Entry Points
+| Goal | Recommended Track(s) |
+|---|---|
+| Build quantum hardware | T1 (Hardware) |
+| Prove quantum speedups | T2 (Algorithms & Complexity) |
+| Quantum AI / ML | T3 (QML) |
+| Cryptography / security | T4 (Cryptography) |
+| Path to fault tolerance | T12 (Error Correction) |
+| Simulate molecules | T7 (Simulation) |
+
 ### Part-time / Self-paced
 Complete each checkpoint before moving. No rush. Physics and math take time to internalize.
 
 ---
 
-*Document maintained by SUTD Quantum Initiatives. Last updated: 2026-05-20.*
+*Document maintained by SUTD Quantum Initiatives. Last updated: 2026-06-05.*
 *Contributions and corrections welcome — open an issue or submit a pull request.*
